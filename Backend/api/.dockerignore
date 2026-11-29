@@ -1,0 +1,26 @@
+# Runtime secrets are injected by the deployment platform, never copied into
+# the image build context.
+.env
+.env.*
+
+# npm dependencies and Next.js output are generated in the image stages.
+node_modules
+.next
+out
+dist
+build
+coverage
+*.tsbuildinfo
+
+# Source-control and local development metadata are not runtime inputs.
+.git
+.gitignore
+.github
+.vscode
+.idea
+
+# Logs and local Docker files are not required for the API build.
+*.log
+Dockerfile*
+docker-compose*.yml
+docker-compose*.yaml

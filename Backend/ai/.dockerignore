@@ -1,0 +1,27 @@
+# Never include local secrets or dotenv files in the build context.
+.env
+.env.*
+
+# Recreate the virtual environment and exclude Python local artifacts.
+.venv
+venv
+__pycache__
+*.py[cod]
+.pytest_cache
+.coverage
+htmlcov
+.mypy_cache
+.ruff_cache
+
+# Repository metadata and local tooling are not required by the image.
+.git
+.gitignore
+.github
+.vscode
+.idea
+
+# Logs and local Docker artifacts are not application inputs.
+*.log
+Dockerfile*
+docker-compose*.yml
+docker-compose*.yaml

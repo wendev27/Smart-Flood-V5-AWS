@@ -1,0 +1,25 @@
+# Never send credentials or local environment files to the Docker daemon.
+.env
+.env.*
+
+# Dependencies and build output are recreated inside the image.
+node_modules
+.next
+out
+dist
+build
+coverage
+*.tsbuildinfo
+
+# Repository metadata and local tooling are not application inputs.
+.git
+.gitignore
+.github
+.vscode
+.idea
+
+# Local logs and Docker artifacts are not needed by the production build.
+*.log
+Dockerfile*
+docker-compose*.yml
+docker-compose*.yaml
